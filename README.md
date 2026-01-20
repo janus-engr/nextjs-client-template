@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Client Template
 
-## Getting Started
+A reusable Next.js App Router starter with Tailwind design tokens, shared UI primitives, state management, validation helpers, and testing/Storybook tooling.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Tailwind design system tokens (palette + typography scale).
+- UI primitives: buttons, inputs, cards, badges, logo, header, and nav.
+- Theme switcher (light/dark) with local storage.
+- Zustand store example.
+- Zod validation helper + example form.
+- React Query example (default) and SWR optional example.
+- Protected routes (middleware + client guard).
+- Unit tests with Jest + React Testing Library.
+- Storybook (light theme default).
+- Prettier + ESLint presets.
+- Template cleanup script.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Getting started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Install dependencies and start the dev server:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `pnpm install`
+- `pnpm dev`
 
-## Learn More
+## Scripts
 
-To learn more about Next.js, take a look at the following resources:
+- `pnpm lint` / `pnpm lint:fix`
+- `pnpm test` / `pnpm test:watch`
+- `pnpm storybook`
+- `pnpm build-storybook`
+- `pnpm format` / `pnpm format:check`
+- `pnpm template:clean` (removes demo pages/components)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Template cleanup
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Run `pnpm template:clean` to remove example routes, stories, and demo content while keeping the base structure.
